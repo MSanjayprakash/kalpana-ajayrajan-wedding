@@ -1,0 +1,143 @@
+{
+  "rituals": [
+    {
+      "id": 1,
+      "title": "Welcome",
+      "shortDescription": "Guests are welcomed with the traditional and auspicious sounds of nadaswaram and melam.",
+      "fullDescription": "Guests are welcomed with the traditional and auspicious sounds of nadaswaram and melam. A warm welcome to begin the celebrations.",
+      "icon": "welcome",
+      "chapter": "The beginning"
+    },
+    {
+      "id": 2,
+      "title": "Kasi Yatra",
+      "shortDescription": "Ajayrajan sets off on a playful pilgrimage to Kasi before Kalpana’s family invites him back.",
+      "fullDescription": "Ajayrajan’s playful pilgrimage sees him set off to Kasi in search of knowledge, abandoning married life, only to be lovingly brought back by Kalpana’s parents offering her hand in marriage.",
+      "icon": "kasi-yatra",
+      "chapter": "The beginning"
+    },
+    {
+      "id": 3,
+      "title": "Oonjal",
+      "shortDescription": "Kalpana and Ajayrajan exchange garlands and take their place on the traditional swing.",
+      "fullDescription": "Kalpana and Ajayrajan exchange garlands, symbolising acceptance and love. They then sit on the oonjal for a happy and balanced life together while elderly women perform a ritual to remove evil eyes.",
+      "icon": "oonjal",
+      "chapter": "The beginning"
+    },
+    {
+      "id": 4,
+      "title": "Panigrahanam",
+      "shortDescription": "Ajayrajan takes Kalpana’s right hand in his, accepting her as his life partner.",
+      "fullDescription": "Ajayrajan takes Kalpana’s right hand in his to accept her as his life partner — one of the most important rituals solemnising the marriage.",
+      "icon": "panigrahanam",
+      "chapter": "The sacred union"
+    },
+    {
+      "id": 5,
+      "title": "Kanyadanam & Koorai Pudavai",
+      "shortDescription": "Kalpana’s family entrusts her care and happiness to her new family, followed by a gift of silk.",
+      "fullDescription": "Kalpana’s father offers their beloved daughter in marriage to Ajayrajan, entrusting her care, love and happiness to her new family. A traditional nine-yard pure silk saree (koorai pudavai) is gifted by Ajayrajan’s parents for Kalpana to wear for the thirumangalyam ritual.",
+      "icon": "koorai-pudavai",
+      "chapter": "The sacred union"
+    },
+    {
+      "id": 6,
+      "title": "Manglaya Dharanam",
+      "shortDescription": "Ajayrajan ties the sacred thread around Kalpana’s neck, marking the beginning of their life together.",
+      "fullDescription": "After the preceding rituals, Ajayrajan ties the sacred thread around Kalpana’s neck, marking the beginning of their life together. The first knot is tied by Ajayrajan and the second and third knots by his sisters.",
+      "icon": "mangalyam",
+      "chapter": "The sacred union"
+    },
+    {
+      "id": 7,
+      "title": "Sapthapathi",
+      "shortDescription": "Together they take seven steps around the sacred fire, promising to support one another.",
+      "fullDescription": "Together they take seven steps around the sacred fire, vowing to support, respect and grow with each other.",
+      "icon": "saptapadi",
+      "chapter": "The sacred union"
+    },
+    {
+      "id": 8,
+      "title": "Laaja Homam",
+      "shortDescription": "Kalpana and Ajayrajan offer puffed rice into the sacred fire together.",
+      "fullDescription": "Kalpana’s brother fills her hands with puffed rice, symbolising her family’s lifelong support, and Ajayrajan guides her hands to offer it into the agni. This marks the conclusion of the main Muhurtham rituals.",
+      "icon": "laja-homam",
+      "chapter": "The sacred union"
+    },
+    {
+      "id": 9,
+      "title": "Grahapravesh",
+      "shortDescription": "Kalpana and Ajayrajan are welcomed into the groom’s family space and a new home together.",
+      "fullDescription": "After the formal wedding proceedings, Kalpana and Ajayrajan are invited along with her parents to the groom’s house, represented by the room occupied by his family, symbolising the beginning of their life in their own home.",
+      "icon": "grahapravesh",
+      "chapter": "A new beginning"
+    },
+    {
+      "id": 10,
+      "title": "Nalangu",
+      "shortDescription": "A joyful finale of games, laughter and playful traditions brings both families together.",
+      "fullDescription": "A fun-filled time of games, quizzes and laughter, keeping everyone entertained while informally introducing the extended families to one another.",
+      "icon": "nalangu",
+      "chapter": "A new beginning"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/kalpana-ajayrajan-celebration.webp",
+      "alt": "Kalpana and Ajayrajan in their celebration portrait",
+      "position": "center top"
+    },
+    {
+      "src": "/images/kalpana-ajayrajan-wedding.webp",
+      "alt": "Kalpana and Ajayrajan in their wedding portrait",
+      "position": "center top"
+    }
+  ],
+  "wedding": {
+    "families": [
+      {
+        "label": "Bride’s Side",
+        "father": "Kandhan",
+        "mother": "Kavitha",
+        "child": "Kalpana"
+      },
+      {
+        "label": "Groom’s Side",
+        "father": "Gopikannan",
+        "mother": "Devika",
+        "child": "Ajayrajan"
+      }
+    ],
+    "venue": {
+      "name": "VS Mahal",
+      "address": "Kakkalur Bypass Road",
+      "city": "Tiruvallur",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=VS%20Mahal%2C%20Kakkalur%20Bypass%20Road%2C%20Tiruvallur"
+    },
+    "countdownAt": "2027-02-08T06:00:00+05:30",
+    "days": [
+      {
+        "date": "2027-02-07",
+        "events": [
+          {
+            "name": "Reception",
+            "time": "6:30 PM",
+            "timePrefix": "From",
+            "icon": "lamp"
+          }
+        ]
+      },
+      {
+        "date": "2027-02-08",
+        "events": [
+          {
+            "name": "Marriage",
+            "time": "6:00 AM",
+            "icon": "arch"
+          }
+        ]
+      }
+    ],
+    "thankYouMessage": ""
+  }
+}

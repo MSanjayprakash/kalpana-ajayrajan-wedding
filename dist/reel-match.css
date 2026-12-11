@@ -1,0 +1,32 @@
+/* Filmed-version differences from the newer live-site hero. */
+[data-reveal]{opacity:0}.runtime-shown{opacity:1}.invitation-music[hidden]{display:none!important}
+.reference-hero{container-type:inline-size}.reference-hero .courtyard-background{object-fit:fill!important}
+.reference-hero .courtyard-copy.simple-hero-copy{inset:0!important;width:100%!important;max-width:none!important;transform:none!important;margin:0!important;padding:0!important}
+.reference-hero .courtyard-copy:before{display:none!important}
+.reference-hero .hero-shri,.reference-hero .hero-invitation-line,.reference-hero .hero-floral-rule,.reference-hero .hero-weds{visibility:hidden}
+.reference-hero .simple-hero-copy h1{position:absolute;inset:27.2% 0 auto!important;font-size:8.33cqw!important;line-height:1!important;letter-spacing:-.025em!important;color:#493e31!important;text-shadow:none!important;margin:0!important}
+.reference-hero .simple-hero-copy h1>span{position:absolute!important;inset:0 0 auto!important;display:block!important}
+.reference-hero .simple-hero-copy h1>span:last-child{top:11.2svh!important}
+.reference-hero .courtyard-bottom{width:42%!important;bottom:8.65%!important}
+.reference-hero .wedding-countdown{gap:1.39cqw!important}
+.reference-hero .wedding-countdown>div{min-height:11.1cqw!important;padding:1.65cqw .4cqw!important;gap:1.1cqw!important;background:#fffaf2f5!important;border-color:#dfd5c3!important}
+.reference-hero .wedding-countdown strong{font-size:4.72cqw!important;line-height:1!important}
+.reference-hero .wedding-countdown small{font-size:1.11cqw!important;letter-spacing:.1cqw!important}
+.reference-hero .reference-scroll{background:none!important;text-shadow:none!important;color:transparent!important}.reference-hero .reference-scroll svg{visibility:hidden}
+.traditions-timeline{background:#fbf8f1;color:#503124}.traditions-scene{display:none}
+.traditions-timeline:before{position:absolute;inset:0;background:url('/Dreamy%20Indian%20Temple%20Wedding%20Courtyard.webp') center top/100% 100% no-repeat;opacity:.18}
+.traditions-introduction h2,.traditions-introduction p,.traditions-introduction>span{color:#513c2b;text-shadow:none}
+.tradition-story{background:linear-gradient(135deg,#fffdf8,#f8f3e9);border-color:#dacbb2;box-shadow:0 12px 25px #6b513524,inset 0 1px #fff}
+.tradition-copy h3,.tradition-copy p{color:#5e4a36}.tradition-marker,.tradition-step:nth-child(2n) .tradition-marker{background:#fffaf1;box-shadow:none}.traditions-curve path{stroke:#9c8769}
+.tradition-read-more{background:#613b27;border-color:#613b27;border-radius:4px}.tradition-drawing,.ritual-illustration{mix-blend-mode:multiply}
+.runtime-slide-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1}}
+@media(orientation:portrait){.memory-hint-pointer{display:none!important}.memory-hint-touch{display:inline!important}}
+@media(min-width:900px) and (orientation:portrait){
+  .thank-you.hero{display:block;padding:clamp(290px,52svh,520px) 24px 44px}
+  .thank-you .hero-image{inset:0 0 auto;width:100%;height:clamp(340px,64svh,620px)}
+  .thank-you .hero-image img{object-position:center}
+  .thank-you .hero-image:after{background:linear-gradient(180deg,#24140e33,transparent 35%,#24140e80 70%,#24140e 100%)}
+  .thank-you .hero-copy{position:relative;width:100%;padding:0;margin:0 auto;max-width:600px}
+  .thank-you .hero-line{max-width:400px}
+}

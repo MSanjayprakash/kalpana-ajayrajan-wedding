@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kalpana and Ajayrajan//Wedding Invitation//EN
+BEGIN:VEVENT
+UID:kalpana-ajayrajan-20270207@wedding.local
+DTSTAMP:20261210T000000Z
+DTSTART:20270207T130000Z
+SUMMARY:Kalpana & Ajayrajan — Reception
+LOCATION:VS Mahal\, Kakkalur Bypass Road\, Tiruvallur
+END:VEVENT
+BEGIN:VEVENT
+UID:kalpana-ajayrajan-20270208@wedding.local
+DTSTAMP:20261210T000000Z
+DTSTART:20270208T003000Z
+SUMMARY:Kalpana & Ajayrajan — Marriage
+LOCATION:VS Mahal\, Kakkalur Bypass Road\, Tiruvallur
+END:VEVENT
+END:VCALENDAR
