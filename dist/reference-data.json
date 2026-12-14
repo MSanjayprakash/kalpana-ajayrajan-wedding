@@ -1,0 +1,61 @@
+{
+  "gallery": [
+    {
+      "src": "/images/kalpana-ajayrajan-celebration.webp",
+      "alt": "Ajayrajan and Kalpana in their celebration portrait",
+      "position": "center top"
+    },
+    {
+      "src": "/images/kalpana-ajayrajan-wedding.webp",
+      "alt": "Ajayrajan and Kalpana in their wedding portrait",
+      "position": "center top"
+    }
+  ],
+  "wedding": {
+    "families": [
+      {
+        "label": "Bride’s Side",
+        "father": "Kandhan",
+        "mother": "Kavitha",
+        "child": "Kalpana"
+      },
+      {
+        "label": "Groom’s Side",
+        "father": "Gopikannan",
+        "mother": "Devika",
+        "child": "Ajayrajan"
+      }
+    ],
+    "venue": {
+      "name": "VS Mahal",
+      "address": "Kakkalur Bypass Road",
+      "city": "Tiruvallur",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=VS%20Mahal%2C%20Kakkalur%20Bypass%20Road%2C%20Tiruvallur"
+    },
+    "countdownAt": "2027-02-08T06:00:00+05:30",
+    "days": [
+      {
+        "date": "2027-02-07",
+        "events": [
+          {
+            "name": "Reception",
+            "time": "6:30 PM",
+            "timePrefix": "From",
+            "icon": "lamp"
+          }
+        ]
+      },
+      {
+        "date": "2027-02-08",
+        "events": [
+          {
+            "name": "Marriage",
+            "time": "6:00 AM",
+            "icon": "arch"
+          }
+        ]
+      }
+    ],
+    "thankYouMessage": ""
+  }
+}
